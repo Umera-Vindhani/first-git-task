@@ -1,0 +1,4 @@
+Hi, I am Umera Vindhani. 
+I am passionate about web development and have worked with frontend technologies like React.js, HTML, CSS, and JavaScript, 
+as well as backend technologies like PHP, Node.js, and Java Spring Boot. 
+I also have experience with databases such as MySQL, MongoDB, and H2.
